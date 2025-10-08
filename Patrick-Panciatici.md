@@ -28,5 +28,5 @@ We created a toy example in DC approximation that focuses on substation reconfig
 
 See below for a link to a report that explains the test case in detail. The same repository contains the source code for an AMPL implementation that solves it as a MILP.
 
-[Test Case Description](url)
+[Test Case Description](https://github.com/panciatici/Optimal-grid-configuration_a-simple-test-case/blob/main/OptimalGridConfiguration.pdf)
 
