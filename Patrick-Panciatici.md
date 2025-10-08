@@ -5,7 +5,7 @@ Introduction to Measurement and Signal Processing for Power Systems
 
 > Training Session - CRESYM - October 2025
 
-* [Slides](url)
+* [Slides](https://github.com/panciatici/Introduction-to-Measurement-and-Signal-Processing-for-Power-Systems/blob/main/Training_session_CRESYM__Measure_Signal_veryLast.pdf)
 
 * [Notebook](url)
 
