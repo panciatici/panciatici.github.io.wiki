@@ -7,6 +7,6 @@ Introduction to Measurement and Signal Processing for Power Systems
 
 * [Slides](https://github.com/panciatici/Introduction-to-Measurement-and-Signal-Processing-for-Power-Systems/blob/main/Training_session_CRESYM__Measure_Signal_veryLast.pdf)
 
-* [Notebook](url)
+* [Notebook](https://github.com/panciatici/Introduction-to-Measurement-and-Signal-Processing-for-Power-Systems/blob/main/Numerical_Exp_Estimation_Phasor.ipynb)
 
 # Test Cases
